@@ -1,0 +1,16 @@
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.exe
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.deps.json
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.runtimeconfig.json
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.runtimeconfig.dev.json
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.dll
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\bin\Debug\net10.0\lukacsmilan.pdb
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.AssemblyInfoInputs.cache
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.AssemblyInfo.cs
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.csproj.CoreCompileInputs.cache
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.dll
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\refint\lukacsmilan.dll
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.pdb
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmilan.genruntimeconfig.cache
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\ref\lukacsmilan.dll
+C:\Users\lukacs.milan\Desktop\lukacsmilan\lukacsmilan\obj\Debug\net10.0\lukacsmi.552A0CA0.Up2Date
